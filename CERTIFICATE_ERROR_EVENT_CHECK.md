@@ -10,7 +10,7 @@ If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScrip
 ### Auditing
 Verify that the application does not explicitly opt-out from TLS validation.
 
-Look for occurrences of certificate-error and setCertificateVerifyProc:
+Look for occurrences of certificate-error:
 ```js
 app.on('certificate-error', (event, webContents, url, error, certificate, callback) => { //error in cert
     if (url === 'https://doyensec.com') {
