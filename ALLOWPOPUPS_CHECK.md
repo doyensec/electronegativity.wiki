@@ -1,4 +1,4 @@
-## AllowPopupCheck - Do not allow popups in webview 
+## ALLOWPOPUPS_CHECK - Do not allow popups in webview 
 When the allowpopups attribute is present, the guest page will be allowed to open new
 windows. Popups are disabled by default.
 
