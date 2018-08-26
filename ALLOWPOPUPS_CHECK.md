@@ -8,4 +8,7 @@ windows. Popups are disabled by default.
 Disabling popups reduces the risk of UI-redressing attacks and limits the exploitability of window abuses. Additionally, popups are often used for intrusive advertising and persistency in JavaScript-based attacks.
 
 ### Auditing
-Search for occurrences of allowpopups in webview tags: `<webview src=“https://doyensec.com/" allowpopups></webview>`|
+Search for occurrences of allowpopups in webview tags: 
+```html
+<webview src="https://doyensec.com/" allowpopups></webview>
+```
