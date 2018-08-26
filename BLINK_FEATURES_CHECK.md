@@ -19,8 +19,3 @@ mainWindow = new BrowserWindow({
     }
 });
 ```
-
-Also, look for blinkFeatures selections:
-```html
-<webview src="https://doyensec.com/" blinkfeatures="PreciseMemoryInfo, CSSVariables"></webview>
-```
