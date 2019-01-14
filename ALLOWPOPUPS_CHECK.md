@@ -1,5 +1,5 @@
 ## ALLOWPOPUPS_CHECK - Do not allow popups in webview 
-When the allowpopups attribute is present, the guest page will be allowed to open new
+When the `allowpopups` attribute is present, the guest page will be allowed to open new
 windows. Popups are disabled by default.
 
 ***
@@ -8,7 +8,10 @@ windows. Popups are disabled by default.
 Disabling popups reduces the risk of UI-redressing attacks and limits the exploitability of window abuses. Additionally, popups are often used for intrusive advertising and persistency in JavaScript-based attacks.
 
 ### Auditing
-Search for the `blinkfeatures` attribute in `webview` tags:
+Search for the specific `allowpopups` blinkfeatures attribute in `webview` tags:
 ```xml
 <webview src="https://doyensec.com/" allowpopups></webview>
 ```
+
+### References
+* https://electronjs.org/docs/all#10-do-not-use-allowpopups
