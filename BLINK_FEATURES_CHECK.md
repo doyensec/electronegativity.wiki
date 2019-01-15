@@ -1,5 +1,5 @@
 ## BLINK_FEATURES_CHECK - Do not use Chromium’s experimental features 
-The experimentalFeatures, experimentalCanvasFeatures, blinkFeatures flags can be
+The _experimentalFeatures_, _experimentalCanvasFeatures_, _blinkFeatures_ flags can be
 used to enable Chromium’s features, which increase the overall attack surface for
 production applications. blinkFeatures allows to selectively specify a feature of Blink
 (Chromium web browser engine) to be enabled during runtime.
@@ -19,3 +19,6 @@ mainWindow = new BrowserWindow({
     }
 });
 ```
+
+### References
+* https://electronjs.org/docs/all#9-do-not-use-enableblinkfeatures
