@@ -29,7 +29,7 @@ win.webContents.on('will-navigate', (event, newURL) => {
 
 However, libchromiumcontent will trigger middle-click events as `auxclick` instead of `click`.
 
-If you use `webview`, your application needs to be explicitly disable this insecure behaviour using something like:
+If you use `webview`, your application has to explicitly disable this insecure behaviour using something like:
 ```xml
 <webview src="https://www.github.com/" disableblinkfeatures="Auxclick"></webview>
 ```
