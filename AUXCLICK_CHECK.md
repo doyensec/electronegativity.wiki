@@ -15,7 +15,7 @@ Middle-click events can be leverage to subvert the flow of the application.
 
 ### Auditing
 Creation of a new window or the navigation to a specific origin can be
-inspected and validated using callbacks for the new-window and willnavigate
+inspected and validated using callbacks for the _new-window_ and _willnavigate_
 events. Your application can limit the navigation flows by
 implementing something like:
 ```js
@@ -26,8 +26,9 @@ win.webContents.on('will-navigate', (event, newURL) => {
 })
 ```
 
-In the default configuration of Electron (at the time of writing), middle-click
-support needs to be explicitly disabled by the application using:
+
+However, libchromiumcontent will trigger middle-click events as `auxclick` instead of `click`.
+Your application needs to be explicitly disable this insecure behaviour using something like:
 ```js
 mainWindow = new BrowserWindow({
     "webPreferences": {
@@ -35,3 +36,6 @@ mainWindow = new BrowserWindow({
     }
 });
 ```
+
+### References
+* https://github.com/electron/electron/issues/10315
