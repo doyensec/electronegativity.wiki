@@ -11,3 +11,6 @@ Search for occurrences of allowpopups in webview tags:
 ```xml
 <webview src="https://doyensec.com/" blinkfeatures="PreciseMemoryInfo,CSSVariables"></webview>
 ```
+
+### References
+* https://electronjs.org/docs/all#9-do-not-use-enableblinkfeatures
