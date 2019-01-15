@@ -11,10 +11,10 @@ Electronegativity currently implements the following checks:
 1. BlinkFeaturesHTMLCheck.js - [BLINK_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/BLINK_FEATURES_HTML_CHECK)
 1. CertificateErrorEventCheck.js - [CERTIFICATE_ERROR_EVENT_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_ERROR_EVENT_CHECK)
 1. CertificateVerifyProcCheck.js - [CERTIFICATE_VERIFY_PROC_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_VERIFY_PROC_CHECK)
-<---here
 1. ContextIsolationCheck.js - [CONTEXT_ISOLATION_CHECK](https://github.com/doyensec/electronegativity/wiki/CONTEXT_ISOLATION_CHECK)
 1. CustomArgumentsCheck.js - [CUSTOM_ARGUMENTS_CHECK](https://github.com/doyensec/electronegativity/wiki/CUSTOM_ARGUMENTS_CHECK)
 1. ElectronVersionCheck.js - [ELECTRON_VERSION](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION)
+<--here
 1. EvalCheck.js - [EVAL_CHECK](https://github.com/doyensec/electronegativity/wiki/EVAL_CHECK)
 1. ExperimentalFeaturesHTMLCheck.js - [EXPERIMENTAL_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_HTML_CHECK)
 1. ExperimentalFeaturesJavascriptCheck.js - [EXPERIMENTAL_FEATURES_JAVASCRIPT_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_JAVASCRIPT_CHECK)
