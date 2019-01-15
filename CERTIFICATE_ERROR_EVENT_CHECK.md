@@ -1,5 +1,5 @@
 ## CERTIFICATE_ERROR_EVENT_CHECK - Insecure TLS Validation
-When using HTTP as the transport, security is provided by Transport Layer Security  (TLS). TLS, and its predecessor SSL, are widely used on the Internet to authenticate a service to a client, and then to provide confidentiality to the channel. These two checks look for two of the most common mistakes that lead to insecure TLS validation which happens when the app voluntary opts-out of TLS certificates validation which may allow an attacker to bypass Transport Layer Security
+When using HTTP as the transport, security is provided by Transport Layer Security  (TLS). TLS, and its predecessor SSL, are widely used on the Internet to authenticate a service to a client, and then to provide confidentiality to the channel. This check looks for a common mistake that lead to insecure TLS validation which happens when the app voluntary opts-out of TLS certificates validation.
 
 ***
 
@@ -10,7 +10,7 @@ If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScrip
 ### Auditing
 Verify that the application does not explicitly opt-out from TLS validation.
 
-Look for occurrences of certificate-error:
+Look for occurrences of `certificate-error`:
 ```js
 app.on('certificate-error', (event, webContents, url, error, certificate, callback) => { //error in cert
     if (url === 'https://doyensec.com') {
@@ -20,3 +20,7 @@ app.on('certificate-error', (event, webContents, url, error, certificate, callba
     }
 })
 ```
+
+### References
+* https://en.wikipedia.org/wiki/HTTPS
+* https://letsencrypt.org/how-it-works/
