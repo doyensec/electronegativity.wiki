@@ -1,4 +1,4 @@
-## INSECURE_CONTENT_JAVASCRIPT_CHECK - Do not allow insecure HTTP connections 
+## INSECURE_CONTENT_JS_CHECK - Do not allow insecure HTTP connections 
 When using HTTP as the transport, security is provided by Transport Layer
 Security  (TLS). TLS, and its predecessor SSL, are widely used on the Internet to
 authenticate a service to a client, and then to provide confidentiality to the channel. 
