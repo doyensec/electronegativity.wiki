@@ -1,4 +1,4 @@
-## EXPERIMENTAL_FEATURES_CHECK - Do not use Chromium’s experimental features 
+## EXPERIMENTAL_FEATURES_JS_CHECK - Do not use Chromium’s experimental features 
 
 The `experimentalFeatures` and `experimentalCanvasFeatures` flags can be used to enable Chromium’s experimental features, which increase the overall attack surface for production applications. 
 ***
