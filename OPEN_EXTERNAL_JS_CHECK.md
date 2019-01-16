@@ -1,4 +1,4 @@
-## OPEN_EXTERNAL_CHECK - Review the use of openExternal 
+## OPEN_EXTERNAL_JS_CHECK - Review the use of openExternal 
 Shell’s `openExternal()` allows opening a given external protocol URI with the desktop’s native utilities. For instance, on macOS, this function is similar to the `open` terminal command utility and will open the specific application based on the URI and filetype association. When `openExternal` is used with untrusted content, it can be leveraged to execute arbitrary commands, as demonstrated by the following example:
 ```js
 const { shell } = require('electron')
