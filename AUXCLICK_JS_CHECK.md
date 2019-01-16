@@ -1,4 +1,4 @@
-## AUXCLICK_CHECK - Limit navigation flows to untrusted origins 
+## AUXCLICK_JS_CHECK - Limit navigation flows to untrusted origins 
 The creation of a new browser window or the navigation to untrusted origins may lead
 to severe vulnerabilities. Additionally, middle-click causes Electron to open a link within
 a new window. Under certain circumstances, this can be leveraged to execute arbitrary
