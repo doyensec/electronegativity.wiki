@@ -1,4 +1,4 @@
-## CONTEXT_ISOLATION_CHECK - Review the use of the contextIsolation option 
+## CONTEXT_ISOLATION_JS_CHECK - Review the use of the contextIsolation option 
 
 `contextIsolation` introduces JavaScript context isolation for preload scripts, as implemented in Chrome Content Scripts. Using this **important** option, it is possible to obtain:
 
