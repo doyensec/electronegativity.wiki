@@ -17,7 +17,7 @@ Electronegativity currently implements the following checks:
 1. ElectronVersionJSCheck.js - [ELECTRON_VERSION_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION_JSON_CHECK)
 1. ExperimentalFeaturesHTMLCheck.js - [EXPERIMENTAL_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_HTML_CHECK)
 1. ExperimentalFeaturesJSCheck.js - [EXPERIMENTAL_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_JS_CHECK)
-1. HTTPResourcesJSCheck.js - [HTTP_RESOURCES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_CHECK)<--here
+1. HTTPResourcesJSCheck.js - [HTTP_RESOURCES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_JS_CHECK)<--here
 1. HTTPResourcesHTMLCheck.js - [HTTP_RESOURCES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_HTML_CHECK)
 1. InsecureContentHTMLCheck.js - [INSECURE_CONTENT_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_HTML_CHECK)
 1. InsecureContentJSCheck.js - [INSECURE_CONTENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_JS_CHECK)
