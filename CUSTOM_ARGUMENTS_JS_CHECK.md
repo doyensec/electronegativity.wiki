@@ -1,4 +1,4 @@
-## CUSTOM_ARGUMENTS_CHECK - Review the use of command line arguments 
+## CUSTOM_ARGUMENTS_JS_CHECK - Review the use of command line arguments 
 With Electron, it is possible to programmatically insert command line arguments to modify the behavior of the framework foundation (LibChromiumcontent and Node.js) and Electron itself. For instance, setting the variable `—proxy-server` will force Chromium to use a specific proxy server, despite system settings. To debug JavaScript
 executed in the main process, Electron allows to attach an external debugger. This feature can be enabled using the  `--debug`  or  `--debug-brk`  command line switch. Additionally, the application can implement custom command line arguments. 
 
