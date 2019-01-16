@@ -1,4 +1,4 @@
-## SANDBOX_CHECK - Use sandbox for untrusted origins
+## SANDBOX_JS_CHECK - Use sandbox for untrusted origins
 While nodeIntegration tackles the problem of limiting access to Node.js primitives from a remote untrusted origin, it does not mitigate security flaws introduced by Electron’s “glorified” APIs. In fact, Electron extends the default JavaScript APIs (E.g. `window.open` returns an instance of BrowserWindowProxy) which leads to a larger attack surface (as demonstrated by our recent nodeIntegration bypass bug, fixed in v1.6.8).
 
 Instead, sandboxed renderers are supposed to expose default JavaScript APIs. We use the “supposed to” form as the current implementation (at the time of writing) is experimental and does not revert the behavior of all “glorified” APIs. If set, this option will sandbox the renderer associated with the window, making it compatible with the Chromium OS-level sandbox.
