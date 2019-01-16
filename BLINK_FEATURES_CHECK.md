@@ -1,22 +1,19 @@
 ## BLINK_FEATURES_CHECK - Do not use Chromium’s experimental features 
-The `experimentalFeatures`, `experimentalCanvasFeatures`, `blinkFeatures` flags can be
-used to enable Chromium’s features, which increase the overall attack surface for
-production applications. blinkFeatures allows to selectively specify a feature of Blink
-(Chromium web browser engine) to be enabled during runtime.
+
+The `blinkFeatures` / `enableBlinkFeatures` flag can be used to selectively enable Blink (Chromium web browser engine) features, which increases the overall attack surface for production applications.
 ***
 
 ### Risk
-Experimental features may introduce bugs and increase the application
-attack surface.
+Experimental features may introduce bugs and increase the application attack surface.
 
 ### Auditing
-Search for experimentalFeatures, experimentalCanvasFeatures flags set to
-true/1 within the webPreferences of BrowserWindow or in the webview tag:
+Search for `blinkFeatures` / `enableBlinkFeatures` flags set to true within the webPreferences of BrowserWindow:
+
 ```js
 mainWindow = new BrowserWindow({
-    "webPreferences": {
-        "experimentalCanvasFeatures": true
-    }
+  "webPreferences": {
+    "enableBlinkFeatures": "CSSVariables"
+  }
 });
 ```
 
