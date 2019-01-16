@@ -6,12 +6,15 @@ Directly fetching content using plain-text HTTP opens your application to Man-in
 ***
 
 ### Risk
-Directly fetching content using plain-text HTTP opens your application to Man-in-the-Middle attacks. If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScript and compromise the user’s host.
+Man-in-the-Middle attacks. If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScript and compromise the user’s host.
 
 ### Auditing
-Look for resources loaded using http, for example:
+Look for resources loaded using *http*, for example:
 
 ```js
 const win = new BrowserWindow({...});
 win.loadURL('http://example.com/');
 ```
+
+### References
+* https://electronjs.org/docs/all#1-only-load-secure-content
