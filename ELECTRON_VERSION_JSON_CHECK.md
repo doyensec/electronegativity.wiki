@@ -1,4 +1,4 @@
-## ELECTRON_VERSION_CHECK - Keep dependencies up-to-date  
+## ELECTRON_VERSION_JSON_CHECK - Keep dependencies up-to-date  
 
 Keep your application in sync with the latest Electron framework release.
 
