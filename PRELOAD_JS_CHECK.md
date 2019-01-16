@@ -1,4 +1,4 @@
-## PRELOAD_CHECK - Review the use of preload scripts 
+## PRELOAD_JS_CHECK - Review the use of preload scripts 
 
 Despite disabling nodeIntegration and enabling sandbox, preload scripts have access to Node.js APIs. When node integration is turned off, the preload script can reintroduce Node global symbols back to the global scope. Also, the current implementation of the Chromium sandbox still allows access to all underlying Electron/Node.js primitives using either the remote module or internal IPC:
 
