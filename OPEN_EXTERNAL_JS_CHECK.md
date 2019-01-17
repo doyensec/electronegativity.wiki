@@ -13,5 +13,8 @@ host. Electron’s Shell provides powerful primitives that must be used with
 caution.
 
 ### Auditing
-Manually review all occurrences of openExternal to ensure that no usersupplied
-content can be injected without validation.
+Manually review all occurrences of `openExternal` to ensure that no user-supplied content can be injected without validation.
+
+### References
+* https://electronjs.org/docs/all#shellopenexternalurl-options-callback
+* https://speakerdeck.com/masatokinugawa/electron-abusing-the-lack-of-context-isolation-curecon-en?slide=39
