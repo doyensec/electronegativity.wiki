@@ -1,6 +1,4 @@
-Welcome to the Electronegativity checks wiki!
-
-This content is used within the tool to document findings and mitigations.
+Welcome to the **Electronegativity Checks** wiki. This content is used within the tool to document findings and mitigations.
 
 Electronegativity currently implements the following checks:
 
