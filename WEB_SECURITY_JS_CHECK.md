@@ -10,11 +10,11 @@ Same-Origin Policy (SOP) will not be enforced.
 ***
 
 ### Risk
-When enabled, SOP is not enforced and mixed content is allowed (e.g. an https page using JavaScript, CSS from http origins).
+When enabled, SOP is not enforced and mixed content is allowed (e.g. https page using JavaScript, CSS from http origins).
 
 ### Auditing
 
-Check the `webPreferences` object passed to `BrowserWindow`, and look for `webSecurity: false`: 
+Check the `webPreferences` object passed to `BrowserWindow`, and look for `webSecurity` false: 
 ```js
 mainWindow = new BrowserWindow({
     "webPreferences": {
