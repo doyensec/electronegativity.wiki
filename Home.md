@@ -11,7 +11,7 @@ Electronegativity currently implements the following checks:
 1. CertificateVerifyProcJSCheck.js - [CERTIFICATE_VERIFY_PROC_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_VERIFY_PROC_JS_CHECK)
 1. ContextIsolationJSCheck.js - [CONTEXT_ISOLATION_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CONTEXT_ISOLATION_JS_CHECK)
 1. CustomArgumentsJSCheck.js - [CUSTOM_ARGUMENTS_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CUSTOM_ARGUMENTS_JS_CHECK)
-1. CSPGlobalCheck.js - [CSP_CHECK](https://github.com/doyensec/electronegativity/wiki/CSP_CHECK)
+1. CSPGlobalCheck.js - [CSP_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/CSP_GLOBAL_CHECK)
 1. DangerousFunctionsJSCheck.js - [DANGEROUS_FUNCTIONS_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/DANGEROUS_FUNCTIONS_JS_CHECK)
 1. ElectronVersionJSCheck.js - [ELECTRON_VERSION_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION_JSON_CHECK)
 1. ExperimentalFeaturesHTMLCheck.js - [EXPERIMENTAL_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_HTML_CHECK)
