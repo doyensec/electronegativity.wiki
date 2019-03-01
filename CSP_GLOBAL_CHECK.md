@@ -1,4 +1,4 @@
-## CSP_CHECK - CSP presence check and review  
+## CSP_GLOBAL_CHECK - CSP presence check and review  
 Electron apps when possible should implement a Content Security Policy (CSP) as an additional layer of protection against cross-site-scripting attacks and data injection attacks.
 There are two ways to set a CSP in Electron: via the
 [`webRequest.onHeadersReceived`](https://github.com/electron/electron/blob/master/docs/api/web-request.md#webrequestonheadersreceivedfilter-listener) handler or directly in the markup using a `<meta>` tag.
