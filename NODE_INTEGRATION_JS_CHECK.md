@@ -1,4 +1,4 @@
-## NODE_INTEGRATION_JS_CHECK - Disable nodeIntegration for untrusted origins 
+## NODE_INTEGRATION_JS_CHECK - Disable `nodeIntegration` for untrusted origins 
 By default, Electron renderers can use Node.js primitives. For instance, a remote untrusted domain rendered in a browser window could invoke Node.js APIs to execute native code on the user’s machine. Similarly, a Cross-Site Scripting (XSS) vulnerability on a website can lead to remote code execution. To display remote content,
 `nodeIntegration` should be disabled in the webPreferences of `BrowserWindow` and `webview` tag. 
 
