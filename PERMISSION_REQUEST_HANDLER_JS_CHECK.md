@@ -1,4 +1,4 @@
-## PERMISSION_REQUEST_HANDLER_JS_CHECK - Use setPermissionRequestHandler for untrusted origins 
+## PERMISSION_REQUEST_HANDLER_JS_CHECK - Use `setPermissionRequestHandler` for untrusted origins 
 When loading remote untrusted content, it is recommended to enable Session’s permissions handler,  which can be used to respond to permission requests. It is possible to access the  session  of existing pages by using the  session  property of `WebContents`, or from the session module.
 ```js
 win = new BrowserWindow()
