@@ -5,12 +5,12 @@
 The Electron security white-paper introduces a checklist of security anti-patterns and must-have features
 to illustrate misconfigurations and vulnerabilities in Electron-based applications. Software developers and security auditors can benefit from this document as it provides a concise, yet comprehensive, summary of potential weaknesses and implementation bugs when developing applications using Electron. Based on this study, we developed Electronegativity to automate the discovery of those security anti-patterns.
 
-### Security Is Everyone's Responsibility
+### Besides Application Vulnerabilities...
 
 It is important to remember that the security of your Electron application is
 the result of the overall security of the framework foundation
 (*Chromium*, *Node.js*), Electron itself, all NPM dependencies and
-your code. In addition to all application code vulnerabilities _potentially_ discovered by this tool, it is your responsibility to follow a few important best practices:
+your code. In addition to all application code vulnerabilities _likely_ discovered by this tool, it is your responsibility to follow a few important best practices:
 
 * **Keep your application up-to-date with the latest Electron framework release.** 
 When releasing your product, you’re also shipping a bundle composed of Electron, 
@@ -51,9 +51,50 @@ Since the tool can be used on both source code and application packages, it is e
 
 In addition to the mandatory ```-i [TARGET]``` command line argument, the user can also specify the following options:
 
-* **-o, --output** This is used for selecting a different output type. By default, the application uses standard terminal output to display results in a compacted table. The user can select Comma-Separate file (CSV) or [Sarif](https://sarifweb.azurewebsites.net/) (SARIF) to obtain a more detailed description of the findings. SARIF stands for Static Analysis Results Interchange Format and it defines a standard format for the output of static analysis tools.
+* **-o, --output** 
 
-* **-c, --checks** By default, the tool will run all checks on the target file(s). However, the user may be interested in specific classes of vulnerabilities only thus it is possible to select a list of checks (comma-separated) to be used. Checks are defined by its name (e.g. CSPJSCheck).
+This is used for selecting a different output type. By default, the application uses standard terminal output to display results in a compacted table. The user can select Comma-Separate file (CSV) or [Sarif](https://sarifweb.azurewebsites.net/) (SARIF) to obtain a more detailed description of the findings. SARIF stands for Static Analysis Results Interchange Format and it defines a standard format for the output of static analysis tools.
+
+E.g. 
+```sh
+$ electronegativity -i [TARGET] -o output.csv
+```
+will return the output in standard output as well as generating _"output.csv"_. The following fields will be included in the comma-separated file: _issue_, _filename_, _location_, _sample_, _description_, _url_
+
+E.g. 
+```sh
+$ electronegativity -i [TARGET] -o output.sarif
+```
+will return the output in standard output as well as generating _"output.sarif"_. Sarif is a json-based format following the [http://json.schemastore.org/sarif-2.0.0](http://json.schemastore.org/sarif-2.0.0) schema.
+
+On macOS (and potentially other platforms), it is possible to leverage the Command (or Cmd) ⌘ key to highlight file paths within terminal output and files in order to quickly open files and review all findings that require manual validation.
+
+![](https://github.com/doyensec/electronegativity/raw/master/docs/img/outputhyperlink.png)
+
+* **-c, --checks** 
+
+By default, the tool will run all checks on the target file(s). However, the user may be interested in specific classes of vulnerabilities only thus it is possible to select a list of checks (comma-separated) to be used. Checks are defined by its name (e.g. CSPGlobalCheck)
+
+E.g. 
+```sh
+$ electronegativity -i [TARGET] -c CSPGlobalCheck
+```
+will return the output for the _CSPGlobalCheck_ only.
+
+### Check Typologies
+
+Electronegativity is build in such a way to easily allow the development of new security checks.
+
+There are three different check types that work respectively on three types of application resources:
+
+* JS (using a combination of [Esprima](http://esprima.org/), [Babel](https://github.com/babel/babel), [TypeScript ESTree](https://github.com/JamesHenry/typescript-estree))
+* HTML (using [Cheerio](https://github.com/cheeriojs/cheerio))
+* JSON (using the native `JSON.parse()`)
+
+Checks can be either "atomic" or "global":
+
+* _Atomic:_  Defines a simple check type, where the check is execute on each branch of the AST/DOM and a single pass of the execution is sufficient to identify vulnerabilities. For example, checks in this category can verify whether a specific flag has value 'true' or 'false'
+* _Global:_  This class of checks is executed after the first round of atomic checks and they work on the array of issues generated by the atomic checks to determine further vulnerabilities or discard false positives. Global checks provides an improved decisional process, which comes in handy for checks that needs to scan every JS/HTML of the target application before determining the presence or absence of a vulnerability. Global checks can specify their dependency of other atomic checks (e.g. "CSPJSCheck" and "CSPHTMLCheck" needs to be executed before "CSPGlobalCheck").
 
 ### Electronegativity Checks
 
