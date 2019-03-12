@@ -100,6 +100,7 @@ Checks can be either "atomic" or "global":
 
 Electronegativity currently implements the following checks:
 
+1. AffinityGlobalCheck.js - [AFFINITY_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/AFFINITY_GLOBAL_CHECK)
 1. AllowPopupCheck.js - [ALLOWPOPUPS_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/ALLOWPOPUPS_HTML_CHECK)
 1. AuxclickJSCheck.js - [AUXCLICK_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_JS_CHECK)
 1. AuxclickHTMLCheck.js - [AUXCLICK_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_HTML_CHECK)
