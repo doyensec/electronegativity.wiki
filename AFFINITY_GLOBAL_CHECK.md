@@ -1,5 +1,5 @@
 ## AffinityGlobalCheck - Review the use of the `affinity` property 
-When specified, web pages with the same affinity will run in the same renderer process. Note that due to reusing the renderer process, certain `webPreferences` options will also be shared between the web pages even when you specified different values for them. This can lead to unexpected security configuration overrides 
+When specified, web pages with the same affinity will run in the same renderer process. Note that due to reusing the renderer process, certain `webPreferences` options will also be shared between the web pages even when you specified different values for them. This can lead to unexpected security configuration overrides. 
 ***
 
 ### Risk
