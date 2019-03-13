@@ -51,7 +51,7 @@ Since the tool can be used on both source code and application packages, it is e
 
 On macOS (and potentially other platforms), it is possible to leverage the Command (or Cmd) ⌘ key to highlight file paths within terminal output and files in order to quickly open resources that require manual validation.
 
-![](https://github.com/doyensec/electronegativity/raw/master/docs/img/outputhyperlink.png)
+![](https://github.com/doyensec/electronegativity/raw/master/docs/resources/img/outputhyperlink.png)
 
 In addition to the mandatory ```-i [TARGET]``` command line argument, the user can also specify the following options:
 
