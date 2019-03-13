@@ -85,6 +85,8 @@ $ electronegativity -i [TARGET] -c CSPGlobalCheck
 ```
 will return the output for the _CSPGlobalCheck_ only.
 
+The full list of all available checks is maintained in the [Electronegativity-Checks-List](https://github.com/doyensec/electronegativity/wiki/%E2%9C%94%EF%B8%8FElectronegativity-Checks-List)
+
 ### Check Typologies
 
 Electronegativity is build in such a way to easily allow the development of new security checks.
