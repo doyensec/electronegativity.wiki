@@ -49,9 +49,15 @@ Where [TARGET] is either the application source code directory, a single JavaScr
 
 Since the tool can be used on both source code and application packages, it is easy to perform testing on both open-source and commercial applications. 
 
+On macOS (and potentially other platforms), it is possible to leverage the Command (or Cmd) ⌘ key to highlight file paths within terminal output and files in order to quickly open resources that require manual validation.
+
+![](https://github.com/doyensec/electronegativity/raw/master/docs/img/outputhyperlink.png)
+
 In addition to the mandatory ```-i [TARGET]``` command line argument, the user can also specify the following options:
 
-* OUTPUT: **-o, --output** 
+### Output selection
+
+> -o, --output
 
 This is used for selecting a different output type. By default, the application uses standard terminal output to display results in a compact table. The user can select Comma-Separate file (CSV) or [Sarif](https://sarifweb.azurewebsites.net/) (SARIF) to obtain a more detailed description of the findings. SARIF stands for Static Analysis Results Interchange Format and it defines a standard format for the output of static analysis tools.
 
@@ -67,11 +73,9 @@ $ electronegativity -i [TARGET] -o output.sarif
 ```
 will return the output in standard output as well as generating _"output.sarif"_. Sarif is a json-based format following the [http://json.schemastore.org/sarif-2.0.0](http://json.schemastore.org/sarif-2.0.0) schema.
 
-On macOS (and potentially other platforms), it is possible to leverage the Command (or Cmd) ⌘ key to highlight file paths within terminal output and files in order to quickly open resources that require manual validation.
+### Checks selection
 
-![](https://github.com/doyensec/electronegativity/raw/master/docs/img/outputhyperlink.png)
-
-* CHECKS: **-c, --checks** 
+> -c, --checks
 
 By default, the tool will run all checks on the target file(s). However, the user may be interested in specific classes of vulnerabilities only thus it is possible to select a list of checks (comma-separated). Checks are defined by its name (e.g. CSPGlobalCheck)
 
@@ -87,9 +91,9 @@ Electronegativity is build in such a way to easily allow the development of new 
 
 There are three different check types that work respectively on three types of application resources:
 
-* JS (using a combination of [Esprima](http://esprima.org/), [Babel](https://github.com/babel/babel), [TypeScript ESTree](https://github.com/JamesHenry/typescript-estree))
-* HTML (using [Cheerio](https://github.com/cheeriojs/cheerio))
-* JSON (using the native `JSON.parse()`)
+* JS 
+* HTML
+* JSON
 
 Checks can be either "atomic" or "global":
 
@@ -98,38 +102,5 @@ Checks can be either "atomic" or "global":
 
 Depending on the specific heuristics used by the check and the type of vulnerability that we're trying to detect, the tool may mark findings as ```*Review Required*``` meaning that the user is required to manually review the affected resources. Going forward, we plan to introduce the concept of _Severity_ and _Confidence_ to help screening between false positives and real issues.
 
-### Electronegativity Checks
-
-Electronegativity currently implements the following checks:
-
-1. AffinityGlobalCheck.js - [AFFINITY_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/AFFINITY_GLOBAL_CHECK)
-1. AllowPopupCheck.js - [ALLOWPOPUPS_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/ALLOWPOPUPS_HTML_CHECK)
-1. AuxclickJSCheck.js - [AUXCLICK_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_JS_CHECK)
-1. AuxclickHTMLCheck.js - [AUXCLICK_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_HTML_CHECK)
-1. BlinkFeaturesJSCheck.js - [BLINK_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/BLINK_FEATURES_JS_CHECK)
-1. BlinkFeaturesHTMLCheck.js - [BLINK_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/BLINK_FEATURES_HTML_CHECK)
-1. CertificateErrorEventJSCheck.js - [CERTIFICATE_ERROR_EVENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_ERROR_EVENT_JS_CHECK)
-1. CertificateVerifyProcJSCheck.js - [CERTIFICATE_VERIFY_PROC_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_VERIFY_PROC_JS_CHECK)
-1. ContextIsolationJSCheck.js - [CONTEXT_ISOLATION_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CONTEXT_ISOLATION_JS_CHECK)
-1. CustomArgumentsJSCheck.js - [CUSTOM_ARGUMENTS_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CUSTOM_ARGUMENTS_JS_CHECK)
-1. CSPGlobalCheck.js - [CSP_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/CSP_GLOBAL_CHECK)
-1. DangerousFunctionsJSCheck.js - [DANGEROUS_FUNCTIONS_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/DANGEROUS_FUNCTIONS_JS_CHECK)
-1. ElectronVersionJSCheck.js - [ELECTRON_VERSION_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION_JSON_CHECK)
-1. ExperimentalFeaturesHTMLCheck.js - [EXPERIMENTAL_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_HTML_CHECK)
-1. ExperimentalFeaturesJSCheck.js - [EXPERIMENTAL_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_JS_CHECK)
-1. HTTPResourcesJSCheck.js - [HTTP_RESOURCES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_JS_CHECK)
-1. HTTPResourcesHTMLCheck.js - [HTTP_RESOURCES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_HTML_CHECK)
-1. InsecureContentHTMLCheck.js - [INSECURE_CONTENT_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_HTML_CHECK) 
-1. InsecureContentJSCheck.js - [INSECURE_CONTENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_JS_CHECK)
-1. NodeIntegrationHTMLCheck.js - [NODE_INTEGRATION_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/NODE_INTEGRATION_HTML_CHECK)
-1. NodeIntegrationAttachEventJSCheck.js - [NODE_INTEGRATION_ATTACH_EVENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/NODE_INTEGRATION_ATTACH_EVENT_JS_CHECK)
-1. NodeIntegrationJSCheck.js - [NODE_INTEGRATION_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/NODE_INTEGRATION_JS_CHECK)
-1. OpenExternalJSCheck.js - [OPEN_EXTERNAL_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/OPEN_EXTERNAL_JS_CHECK)
-1. PermissionRequestHandlerJSCheck.js - [PERMISSION_REQUEST_HANDLER_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PERMISSION_REQUEST_HANDLER_JS_CHECK)
-1. PreloadJSCheck.js - [PRELOAD_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PRELOAD_JS_CHECK)
-1. ProtocolHandlersJSCheck.js - [PROTOCOL_HANDLER_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PROTOCOL_HANDLER_JS_CHECK)
-1. SandboxJSCheck.js - [SANDBOX_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SANDBOX_JS_CHECK)
-1. WebSecurityHTMLCheck.js - [WEB_SECURITY_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_HTML_CHECK)
-1. WebSecurityJSCheck.js - [WEB_SECURITY_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_JS_CHECK)
 
 
