@@ -51,7 +51,7 @@ Since the tool can be used on both source code and application packages, it is e
 
 In addition to the mandatory ```-i [TARGET]``` command line argument, the user can also specify the following options:
 
-* **-o, --output** 
+* OUTPUT: **-o, --output** 
 
 This is used for selecting a different output type. By default, the application uses standard terminal output to display results in a compacted table. The user can select Comma-Separate file (CSV) or [Sarif](https://sarifweb.azurewebsites.net/) (SARIF) to obtain a more detailed description of the findings. SARIF stands for Static Analysis Results Interchange Format and it defines a standard format for the output of static analysis tools.
 
@@ -71,7 +71,7 @@ On macOS (and potentially other platforms), it is possible to leverage the Comma
 
 ![](https://github.com/doyensec/electronegativity/raw/master/docs/img/outputhyperlink.png)
 
-* **-c, --checks** 
+* CHECKS: **-c, --checks** 
 
 By default, the tool will run all checks on the target file(s). However, the user may be interested in specific classes of vulnerabilities only thus it is possible to select a list of checks (comma-separated) to be used. Checks are defined by its name (e.g. CSPGlobalCheck)
 
