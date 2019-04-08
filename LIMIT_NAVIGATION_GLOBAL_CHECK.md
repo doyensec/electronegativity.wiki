@@ -1,0 +1,2 @@
+## LIMIT_NAVIGATION_GLOBAL_CHECK - Missing navigation limits using `.on` 'new-window' and 'will-navigate' events
+This GlobalCheck detect if the atomic LIMIT_NAVIGATION_CHECK is missing, meaning that the `.on` call for  'new-window' and 'will-navigate' is never made in the target application to limit the application's navigation only to trusted origins.
