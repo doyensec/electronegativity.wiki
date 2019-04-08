@@ -1,0 +1,2 @@
+## PERMISSION_REQUEST_HANDLER_GLOBAL_CHECK - Detect missing `setPermissionRequestHandler` for untrusted origins 
+This GlobalCheck detect if the atomic PERMISSION_REQUEST_HANDLER_JS_CHECK is missing, meaning that the `setPermissionRequestHandler` is not set in the target application.
