@@ -8,7 +8,7 @@ This Global Check detects if the atomic [LIMIT_NAVIGATION_CHECK](https://github.
 This setting can be used to limit the exploitability of certain issues. Not enforcing navigation limits leaves the Electron application under full control to remote origins in case of accidental navigation.
 
 ### Auditing
-Check for callback of the `will-navigate` and the `new-windows` events. These callbacks should be implemented to exclude potential flaws in the origin's validation mechanism.
+Check for callbacks on the `will-navigate` and the `new-windows` events. These callbacks should be implemented to exclude potential flaws in the origin's validation mechanism.
 
 
 ### References
