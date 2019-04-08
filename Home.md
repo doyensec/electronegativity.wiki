@@ -129,7 +129,7 @@ Electronegativity currently implements the following checks:
 1. HTTPResourcesHTMLCheck.js - [HTTP_RESOURCES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_HTML_CHECK)
 1. InsecureContentHTMLCheck.js - [INSECURE_CONTENT_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_HTML_CHECK) 
 1. InsecureContentJSCheck.js - [INSECURE_CONTENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_JS_CHECK)
-1. LimitNavigationCheck.js - [LIMIT_NAVIGATION_CHECK](https://github.com/doyensec/electronegativity/wiki/LIMIT_NAVIGATION_CHECK)
+1. LimitNavigationJSCheck.js - [LIMIT_NAVIGATION_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/LIMIT_NAVIGATION_CHECK)
 1. LimitNavigationGlobalCheck.js - [LIMIT_NAVIGATION_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/LIMIT_NAVIGATION_GLOBAL_CHECK)
 1. NodeIntegrationHTMLCheck.js - [NODE_INTEGRATION_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/NODE_INTEGRATION_HTML_CHECK)
 1. NodeIntegrationAttachEventJSCheck.js - [NODE_INTEGRATION_ATTACH_EVENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/NODE_INTEGRATION_ATTACH_EVENT_JS_CHECK)
