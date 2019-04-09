@@ -10,7 +10,7 @@ This check will compare the custom command line arguments set using `appendArgum
 |--ignore-certificate-errors|Ignores certificate-related errors.|
 |--ignore-certificate-errors-spki-list|A set of public key hashes for which to ignore certificate-related errors. If the certificate chain presented by the server does not validate, and one or more certificates have public key hashes that match a key from this list, the error is ignored. The switch value must a be a comma-separated list of Base64-encoded SHA-256 SPKI Fingerprints (RFC 7469, Section 2.4).|
 |--ignore-urlfetcher-cert-requests|Causes net::URLFetchers to ignore requests for SSL client certificates, causing them to attempt an unauthenticated SSL/TLS session. This is intended for use when testing various service URLs (eg: kPromoServerURL, kSbURLPrefix, kSyncServiceURL, etc)|
-|--disable-web-security|Don't enforce the same-origin policy. (Used by people testing their sites.) ↪|
+|--disable-web-security|Don't enforce the same-origin policy. (Used by people testing their sites.) |
 |--host-rules|A comma-separated list of rules that control how hostnames are mapped.|
 |--host-resolver-rules|Like `--host-rules` but these rules only apply to the host resolver.|
 |--auth-server-whitelist|A comma-separated list of servers for which integrated authentication is enabled.|
