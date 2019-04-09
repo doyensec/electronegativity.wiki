@@ -55,8 +55,6 @@ app.commandLine.appendArgument('debug')
 app.commandLine.appendSwitch('proxy-server', '8080')
 ```
 
-Additionally, search for custom arguments (e.g. `--debug`  or  `--debug-brk`) in the package.json file, and within the application codebase. This part of the check is not yet implemented (see https://github.com/doyensec/electronegativity/issues/22).
-
 ## References
 * https://electronjs.org/docs/all#appcommandlineappendargumentvalue
 * https://electronjs.org/docs/all#appcommandlineappendswitchswitch-value
