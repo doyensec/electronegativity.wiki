@@ -77,12 +77,12 @@ will return the output in standard output as well as generating _"output.sarif"_
 
 ### Checks selection
 
-> -c, --checks
+> -l, --checks
 
 By default, the tool will run all checks on the target file(s). However, the user may be interested in specific classes of vulnerabilities only, thus it is possible to select a list of checks (comma-separated). Checks are defined by their names (e.g. CSPGlobalCheck)
 
 ```sh
-$ electronegativity -i [TARGET] -c CSPGlobalCheck
+$ electronegativity -i [TARGET] -l CSPGlobalCheck
 ```
 will return the output for the _CSPGlobalCheck_ only.
 
@@ -114,6 +114,7 @@ Electronegativity currently implements the following checks:
 1. AllowPopupCheck.js - [ALLOWPOPUPS_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/ALLOWPOPUPS_HTML_CHECK)
 1. AuxclickJSCheck.js - [AUXCLICK_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_JS_CHECK)
 1. AuxclickHTMLCheck.js - [AUXCLICK_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/AUXCLICK_HTML_CHECK)
+1. AvailableSecurityFixesGlobalCheck.js - [AVAILABLE_SECURITY_FIXES_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/AVAILABLE_SECURITY_FIXES_GLOBAL_CHECK)
 1. BlinkFeaturesJSCheck.js - [BLINK_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/BLINK_FEATURES_JS_CHECK)
 1. BlinkFeaturesHTMLCheck.js - [BLINK_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/BLINK_FEATURES_HTML_CHECK)
 1. CertificateErrorEventJSCheck.js - [CERTIFICATE_ERROR_EVENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/CERTIFICATE_ERROR_EVENT_JS_CHECK)
@@ -123,7 +124,7 @@ Electronegativity currently implements the following checks:
 1. CustomArgumentsJSONCheck.js - [CUSTOM_ARGUMENTS_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/CUSTOM_ARGUMENTS_JSON_CHECK)
 1. CSPGlobalCheck.js - [CSP_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/CSP_GLOBAL_CHECK)
 1. DangerousFunctionsJSCheck.js - [DANGEROUS_FUNCTIONS_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/DANGEROUS_FUNCTIONS_JS_CHECK)
-1. ElectronVersionJSCheck.js - [ELECTRON_VERSION_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION_JSON_CHECK)
+1. ElectronVersionJSONCheck.js - [ELECTRON_VERSION_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/ELECTRON_VERSION_JSON_CHECK)
 1. ExperimentalFeaturesHTMLCheck.js - [EXPERIMENTAL_FEATURES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_HTML_CHECK)
 1. ExperimentalFeaturesJSCheck.js - [EXPERIMENTAL_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_JS_CHECK)
 1. HTTPResourcesJSCheck.js - [HTTP_RESOURCES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_JS_CHECK)
@@ -141,6 +142,8 @@ Electronegativity currently implements the following checks:
 1. PreloadJSCheck.js - [PRELOAD_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PRELOAD_JS_CHECK)
 1. ProtocolHandlersJSCheck.js - [PROTOCOL_HANDLER_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PROTOCOL_HANDLER_JS_CHECK)
 1. SandboxJSCheck.js - [SANDBOX_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SANDBOX_JS_CHECK)
+1. SecurityWarningsDisabledJSCheck.js - [SECURITY_WARNINGS_DISABLED_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JS_CHECK)
+1. SecurityWarningsDisabledJSONCheck.js - [SECURITY_WARNINGS_DISABLED_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JSON_CHECK)
 1. WebSecurityHTMLCheck.js - [WEB_SECURITY_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_HTML_CHECK)
 1. WebSecurityJSCheck.js - [WEB_SECURITY_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_JS_CHECK)
 
