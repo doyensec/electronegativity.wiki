@@ -5,7 +5,7 @@
 It is possible to force-enable or force-disable these warnings by setting `ELECTRON_DISABLE_SECURITY_WARNINGS` on either process.env or the window object:
 * `process.env['ELECTRON_DISABLE_SECURITY_WARNINGS'] = true;`
 * `win.webContents["ELECTRON_DISABLE_SECURITY_WARNINGS"] = true;`
-* `window.ELECTRON_DISABLE_SECURITY_WARNINGS = true; as detailed in electron/electron#11970 too.`
+* `window.ELECTRON_DISABLE_SECURITY_WARNINGS = true;` as detailed in [electron/electron#11970](https://github.com/electron/electron/issues/11970) too.
 
 Note that if you decide to avoid these warnings because - for example - you run Electronegativity for each build, you may filter this tool's finding by setting the desired output severity (e.g. `--severity=Low`).
 
