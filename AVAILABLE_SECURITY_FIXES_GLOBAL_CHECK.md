@@ -1,4 +1,4 @@
-## AVAILABLE_SECURITY_FIXES_GLOBAL_CHECK - 
+## AVAILABLE_SECURITY_FIXES_GLOBAL_CHECK - Detect if there are security patches available for your current Electron version
 
 Electronegativity has a mechanism to automatically fetch the latest Electron releases along with their change logs from [electron/releases](https://github.com/electron/releases). The repository is managed by the original @electron-bot and is updated every ten minutes. A new commit is published if any of the following change:
 * number of Electron releases on GitHub
