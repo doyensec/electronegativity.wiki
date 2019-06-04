@@ -6,5 +6,10 @@ Proposals of new features and/or ideas on Electronegativity:
 * Introduce a global check to detect `HTTPResourcesJS/HTML` + `nodeIntegration` / `sandbox`;
 * Introduce a global check to check if `sandbox` is enabled along with `nodeIntegration`;
 * Introduce a flag to print only the relative path of the files' findings (e.g. `--code-review`);
+* Get a beautifier option for obfuscated sources
+* Have a different table display settings like `npm audit`. This would allow us to show the description of the finding and also fix every table formatting issue!
+* Improve the `CERTIFICATE_ERROR_EVENT_JS_CHECK` confidence/severity by also checking the callback true/false
+* Review `setImmediate` to limit the number of `DANGEROUS_FUNCTIONS_JS_CHECK`
+* Compare Electron Version with flags not explicitly set
 
 * Everything else labeled as "Enhancement" on the Github issues list;
