@@ -10,6 +10,9 @@ Proposals of new features and/or ideas on Electronegativity:
 * Have a different table display settings like `npm audit`. This would allow us to show the description of the finding and also fix every table formatting issue!
 * Improve the `CERTIFICATE_ERROR_EVENT_JS_CHECK` confidence/severity by also checking the callback true/false
 * Review `setImmediate` to limit the number of `DANGEROUS_FUNCTIONS_JS_CHECK`
-* Compare Electron Version with flags not explicitly set
+* Compare Electron Version with flags not explicitly set.
+* Split nodeIntegrationJSCheck in 3 distinct checks: nodeIntegration, nodeIntegrationInWorker, nodeIntegrationInSubFrames.
+* Design a method to group webPreferences properties by BrowserWindows
+* Design a SecureSettingsGlobalCheck used to warn the auditor if the application do not use all the available webpreferences security settings in a secure way.
 
 * Everything else labeled as "Enhancement" on the Github issues list;
