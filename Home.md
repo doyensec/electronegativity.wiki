@@ -75,6 +75,8 @@ $ electronegativity -i [TARGET] -o output.sarif
 ```
 will return the output in standard output as well as generating _"output.sarif"_. Sarif is a json-based format following the [http://json.schemastore.org/sarif-2.0.0](http://json.schemastore.org/sarif-2.0.0) schema.
 
+By default the file locations are provided in their absolute path notation. If you wish to display only their project-relative path, you can do so by providing the `-r` flag (`--relative`).
+
 ### Checks selection
 
 > -l, --checks
