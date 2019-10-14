@@ -5,7 +5,7 @@ Proposals of new features and/or ideas on Electronegativity:
 * Implement [eslint-scope](https://github.com/eslint/eslint-scope) to make variable scoping working with TypeScript sources (see [this comment on #40](https://github.com/doyensec/electronegativity/pull/40#discussion_r274142173));
 * Introduce a global check to detect `HTTPResourcesJS/HTML` + `nodeIntegration` / `sandbox`;
 * Introduce a global check to check if `sandbox` is enabled along with `nodeIntegration`;
-* Introduce a flag to print only the relative path of the files' findings (e.g. `--code-review`);
+* ~Introduce a flag to print only the relative path of the files' findings (e.g. `--code-review`);~ *Added in v1.3.0 as `-r`*
 * ~Get a beautifier option for obfuscated sources~
 * Have a different table display settings like `npm audit`. This would allow us to show the description of the finding and also fix every table formatting issue!
 * Improve the `CERTIFICATE_ERROR_EVENT_JS_CHECK` confidence/severity by also checking the callback true/false
