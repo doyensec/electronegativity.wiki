@@ -76,6 +76,7 @@ $ electronegativity -i [TARGET] -o output.sarif
 will return the output in standard output as well as generating _"output.sarif"_. Sarif is a json-based format following the [http://json.schemastore.org/sarif-2.0.0](http://json.schemastore.org/sarif-2.0.0) schema.
 
 By default the file locations are provided in their absolute path notation. If you wish to display only their project-relative path, you can do so by providing the `-r` flag (`--relative`).
+It is also possible to provide the `-v` flag to also display a short informative description for each issue encountered.
 
 ### Checks selection
 
@@ -131,6 +132,7 @@ Electronegativity currently implements the following checks:
 1. ExperimentalFeaturesJSCheck.js - [EXPERIMENTAL_FEATURES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/EXPERIMENTAL_FEATURES_JS_CHECK)
 1. HTTPResourcesJSCheck.js - [HTTP_RESOURCES_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_JS_CHECK)
 1. HTTPResourcesHTMLCheck.js - [HTTP_RESOURCES_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_HTML_CHECK)
+1. HTTPResourcesAndNodeIntegrationGlobalCheck - [HTTP_RESOURCES_WITH_NODE_INTEGRATION_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/HTTP_RESOURCES_WITH_NODE_INTEGRATION_GLOBAL_CHECK)
 1. InsecureContentHTMLCheck.js - [INSECURE_CONTENT_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_HTML_CHECK) 
 1. InsecureContentJSCheck.js - [INSECURE_CONTENT_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/INSECURE_CONTENT_JS_CHECK)
 1. LimitNavigationJSCheck.js - [LIMIT_NAVIGATION_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/LIMIT_NAVIGATION_JS_CHECK)
