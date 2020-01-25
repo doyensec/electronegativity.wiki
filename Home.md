@@ -147,6 +147,8 @@ Electronegativity currently implements the following checks:
 1. PermissionRequestHandlerGlobalCheck.js - [PERMISSION_REQUEST_HANDLER_GLOBAL_CHECK](https://github.com/doyensec/electronegativity/wiki/PERMISSION_REQUEST_HANDLER_GLOBAL_CHECK)
 1. PreloadJSCheck.js - [PRELOAD_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PRELOAD_JS_CHECK)
 1. ProtocolHandlersJSCheck.js - [PROTOCOL_HANDLER_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/PROTOCOL_HANDLER_JS_CHECK)
+1. RemoteModuleJSCheck.js - [REMOTE_MODULE_JS_CHECK]
+(https://github.com/doyensec/electronegativity/wiki/REMOTE_MODULE_JS_CHECK)
 1. SandboxJSCheck.js - [SANDBOX_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SANDBOX_JS_CHECK)
 1. SecurityWarningsDisabledJSCheck.js - [SECURITY_WARNINGS_DISABLED_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JS_CHECK)
 1. SecurityWarningsDisabledJSONCheck.js - [SECURITY_WARNINGS_DISABLED_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JSON_CHECK)
