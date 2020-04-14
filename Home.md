@@ -2,7 +2,7 @@
 
 **Electronegativity** is a tool to identify misconfigurations and security anti-patterns in Electron-based applications. It leverages [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree) and [DOM](https://en.wikipedia.org/wiki/Document_Object_Model) parsing to look for security-relevant configurations, as described in our [Electron Security Checklist - A Guide for Developers and Auditors](https://doyensec.com/resources/us-17-Carettoni-Electronegativity-A-Study-Of-Electron-Security-wp.pdf) white-paper.
 
-[[https://github.com/doyensec/electronegativity/raw/master/docs/resources/img/electronegalogo.png|width=100px]]
+[[https://github.com/doyensec/electronegativity/raw/master/docs/resources/img/electronegalogo.png|width=500px]]
 
 The Electron security white-paper introduces a checklist of security anti-patterns and must-have features
 to illustrate misconfigurations and vulnerabilities in Electron-based applications. Software developers and security auditors can benefit from this document as it provides a concise, yet comprehensive, summary of potential weaknesses and implementation bugs when developing applications using Electron. Based on this study, we developed Electronegativity to automate the discovery of those security anti-patterns.
