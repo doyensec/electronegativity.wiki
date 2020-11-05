@@ -93,7 +93,7 @@ will return the output for the _CSPGlobalCheck_ only.
 
 ### Check Typologies
 
-Electronegativity is build in such a way to easily allow the development of new security checks.
+Electronegativity was built in such a way to easily allow the development of new security checks.
 
 There are three different check types that work respectively on three types of application resources:
 
