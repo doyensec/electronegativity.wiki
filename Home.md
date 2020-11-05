@@ -11,7 +11,7 @@ to illustrate misconfigurations and vulnerabilities in Electron-based applicatio
 
 It is important to remember that the security of your Electron application is
 the result of the overall security of the framework foundation
-(*Chromium*, *Node.js*), Electron itself, all NPM dependencies and
+(*Chromium*, *Node.js*), Electron itself, all NPM dependencies, and
 your code. In addition to all application code vulnerabilities _likely_ discovered by this tool, it is your responsibility to follow a few important best practices:
 
 * Keep your application up-to-date with the latest Electron framework release 
@@ -39,7 +39,7 @@ to adopt secure software development best practices and perform security testing
 
 While installing and using Electronegativity is fairly easy, the following section covers some of the details around the tool command line arguments and internal heuristics.
 
-To get Electronegativity up and running, it's possible to use NPM since major releases are pushed to the repository:
+To get Electronegativity up and running, it's possible to use NPM since major releases are pushed to the package manager:
 
 ```sh
 $ npm install @doyensec/electronegativity -g
