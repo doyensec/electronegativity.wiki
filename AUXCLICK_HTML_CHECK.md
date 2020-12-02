@@ -10,7 +10,7 @@ JavaScript in the context of a new window.
 Navigation to untrusted origins can facilitate attacks, thus it is recommend to
 limit the ability of a BrowserWindow and webview guest page to initiate new
 navigation flows.
-Middle-click events can be leverage to subvert the flow of the application. 
+Middle-click events can be leveraged to subvert the flow of the application. 
 
 
 ### Auditing
