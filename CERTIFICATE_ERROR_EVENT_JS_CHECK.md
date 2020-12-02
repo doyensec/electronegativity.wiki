@@ -1,5 +1,5 @@
 ## CERTIFICATE_ERROR_EVENT_JS_CHECK - Insecure TLS Validation
-When using HTTP as the transport, then security is provided by Transport Layer Security  (TLS). TLS, and its predecessor SSL, are widely used on the Internet to authenticate a service to a client, and then to provide confidentiality to the channel. This check looks for a common mistake that lead to insecure TLS validation which happens when the app voluntary opts-out of TLS certificates validation.
+When using HTTP as the transport, then security is provided by Transport Layer Security  (TLS). TLS and its predecessor SSL are widely used on the Internet to authenticate a service to a client, and then to provide confidentiality to the channel. This check looks for a common mistake that leads to insecure TLS validation which happens when the app voluntary opts-out of TLS certificates validation.
 
 ***
 
