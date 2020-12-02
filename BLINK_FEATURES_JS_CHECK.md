@@ -7,7 +7,7 @@ The `blinkFeatures` / `enableBlinkFeatures` flag can be used to enable selective
 Experimental features may introduce bugs and increase the application attack surface.
 
 ### Auditing
-Search for `blinkFeatures` / `enableBlinkFeatures` flags set to true within the webPreferences of BrowserWindow:
+Search for `blinkFeatures` / `enableBlinkFeatures` flags set to true within the `webPreferences` of `BrowserWindow`:
 
 ```js
 mainWindow = new BrowserWindow({
