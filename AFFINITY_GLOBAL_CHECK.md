@@ -1,9 +1,11 @@
 ## AffinityGlobalCheck - Review the use of the `affinity` property 
-When specified, renderers with the same affinity will run in the same renderer process. Note that due to reusing the renderer process, certain `webPreferences` options will also be shared between the web pages even when you specified different values for them. This can lead to unexpected security configuration overrides. 
+When specified, renderers with the same affinity will run in the same renderer process. 
+
+Note that due to reusing the renderer process, certain `webPreferences` properties will also be shared between the web pages even when their values are different. This can lead to unexpected security configuration overrides. 
 ***
 
 ### Risk
-Improper use of `affinity` property can cause the unwanted share of `webPreferences` options
+Improper use of `affinity` property can cause the unwanted share of `webPreferences` options.
 
 ### Auditing
 It is suggested to use exact same `webPreferences` for web pages with the same affinity. Look for all occurrences of the `affinity` attribute and compare their values:
