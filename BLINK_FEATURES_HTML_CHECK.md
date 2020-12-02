@@ -4,7 +4,7 @@ The `blinkFeatures` / `enableBlinkFeatures` flag can be used to enable selective
 ***
 
 ### Risk
-Experimental features may introduce bugs and increase the application's attack surface.
+Experimental features may introduce bugs and increase the attack surface of the application.
 
 ### Auditing
 Search for `blinkFeatures` / `enableBlinkFeatures` flags set to true within webview tags:
