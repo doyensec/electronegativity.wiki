@@ -7,8 +7,8 @@ JavaScript in the context of a new window.
 ***
 
 ### Risk
-Navigation to untrusted origins can facilitate attacks, thus it is recommend to
-limit the ability of a BrowserWindow and webview guest page to initiate new
+Navigation to untrusted origins can facilitate attacks, thus it is recommended to
+limit the ability of a `BrowserWindow` and webview guest page to initiate new
 navigation flows.
 Middle-click events can be leveraged to subvert the flow of the application. 
 
