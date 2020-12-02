@@ -16,7 +16,7 @@ Right now Electronegativity is using `ELECTRON_VERSION_JSON_CHECK` to infer the 
 ***
 
 ### Risk
-Not using the latest safest version of Electron may expose the application to security risks.
+Not using the latest and safest version of Electron may expose the application to security risks.
 
 ### Auditing
 Compare your Electron version with the latest Electron releases, looking for security patches.
