@@ -1,6 +1,6 @@
 ## BLINK_FEATURES_CHECK - Do not use Chromium’s experimental features 
 
-The `blinkFeatures` / `enableBlinkFeatures` flag can be used to selectively enable Blink (Chromium web browser engine) features, which increases the overall attack surface for production applications.
+The `blinkFeatures` / `enableBlinkFeatures` flag can be used to enable selectively Blink (Chromium web browser engine) features, which increases the overall attack surface for production applications.
 ***
 
 ### Risk
