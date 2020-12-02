@@ -1,6 +1,6 @@
 ## CONTEXT_ISOLATION_JS_CHECK - Review the use of the `contextIsolation` option 
 
-`contextIsolation` introduces JavaScript context isolation for preload scripts, as implemented in Chrome Content Scripts. Using this **important** option, it is possible to obtain:
+The `contextIsolation` introduces JavaScript context isolation for preload scripts, as implemented in Chrome Content Scripts. Using this **important** option, it is possible to obtain:
 
 * Different JS contexts between renderers and preload scripts
 * Different JS contexts between renderers and Electron’s framework code 
