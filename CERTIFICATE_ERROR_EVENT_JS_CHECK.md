@@ -4,7 +4,7 @@ When using HTTP as the transport, then security is provided by Transport Layer S
 ***
 
 ### Risk
-TLS validation opt-out should not be used, as it makes possible to sniff and tamper the user’s traffic.
+TLS validation opt-out should not be used because it makes possible to sniff and tamper the user’s traffic.
 If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScript and compromise the user’s host.
 
 ### Auditing
