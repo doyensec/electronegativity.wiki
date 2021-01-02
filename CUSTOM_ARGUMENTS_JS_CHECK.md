@@ -18,7 +18,7 @@ This check will compare the custom command line arguments set using `appendArgum
 |--js-flags|Specifies the flags passed to the Node JS engine. It has to be passed when starting Electron if you want to enable the flags in the main process.|
 |--allow-file-access-from-files|By default, file:// URIs cannot read other file:// URIs. This is an override for developers who need the old behavior for testing.|
 |--allow-no-sandbox-job|Enables the sandboxed processes to run without a job object assigned to them. This flag is required to allow Chrome to run in RemoteApps or Citrix. This flag can reduce the security of the sandboxed processes and allow them to do certain API calls like shut down Windows or access the clipboard.|
-|--allow-running-insecure-content|By default, an https page cannot run JavaScript, CSS or plugins from http URLs. This provides an override to get the old insecure behavior|
+|--allow-running-insecure-content|By default, an https page cannot run JavaScript, CSS or plugins from http URLs. This provides an override to get the old insecure behavior.|
 |--cipher-suite-blacklist|Comma-separated list of SSL cipher suites to disable.|
 |--debug-packed-apps|Adds debugging entries such as Inspect Element to context menus of packed apps.|
 |--disable-features|Lists separated by commas the name of features to disable. See Chromium's base::FeatureList::InitializeFromCommandLine for details|
@@ -31,7 +31,7 @@ This check will compare the custom command line arguments set using `appendArgum
 |--remote-debugging-port|Enables remote debug over HTTP on the specified port|
 |--inspect|Node's inspect flag|
 |--inspect-brk|Node's inspect and break flag|
-|--explicitly-allowed-ports|Explicitly allows additional ports using a comma-separated list of port numbers. |
+|--explicitly-allowed-ports|Explicitly allows additional ports, using a comma-separated list of port numbers. |
 |--expose-internals-for-testing|Exposes the window.internals object to JavaScript for interactive development and debugging of layout tests that rely on it.|
 |--gpu-launcher|Extra command line options for launching the GPU process (normally used for debugging). Use like renderer-cmd-prefix.|
 |--nacl-dangerous-no-sandbox-nonsfi|Disable sandbox even for non SFI mode. This is particularly unsafe as non SFI NaCl heavily relies on the seccomp sandbox.|
@@ -45,7 +45,7 @@ This check will compare the custom command line arguments set using `appendArgum
 
 ### Risk
 The use of additional command line arguments can increase the application attack surface, disable security features or influence the overall security posture.
-For example, if Electron’s debugging is enabled, Electron will listen for V8 debugger protocol messages on the specified  port. An attacker could leverage the external debugger to subvert the application at runtime
+For example, if Electron’s debugging is enabled, Electron will listen for V8 debugger protocol messages on the specified  port. An attacker could leverage the external debugger to subvert the application at runtime.
 
 ### Auditing
 Review all occurrences of `appendArgument` and `appendSwitch`:
