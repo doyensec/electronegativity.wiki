@@ -14,23 +14,23 @@ This check will compare the custom command line arguments set in the `package.js
 |--host-rules|A comma-separated list of rules that control how hostnames are mapped.|
 |--host-resolver-rules|Like `--host-rules` but these rules only apply to the host resolver.|
 |--auth-server-whitelist|A comma-separated list of servers for which integrated authentication is enabled.|
-|--auth-negotiate-delegate-whitelist|A comma-separated list of servers for which delegation of user credentials is required. Without `*` prefix the url has to match exactly.|
+|--auth-negotiate-delegate-whitelist|A comma-separated list of servers for which delegation of user credentials is required. Without `*` prefix, the url has to match exactly.|
 |--js-flags|Specifies the flags passed to the Node JS engine. It has to be passed when starting Electron if you want to enable the flags in the main process.|
 |--allow-file-access-from-files|By default, file:// URIs cannot read other file:// URIs. This is an override for developers who need the old behavior for testing.|
 |--allow-no-sandbox-job|Enables the sandboxed processes to run without a job object assigned to them. This flag is required to allow Chrome to run in RemoteApps or Citrix. This flag can reduce the security of the sandboxed processes and allow them to do certain API calls like shut down Windows or access the clipboard.|
-|--allow-running-insecure-content|By default, an https page cannot run JavaScript, CSS or plugins from http URLs. This provides an override to get the old insecure behavior|
+|--allow-running-insecure-content|By default, an https page cannot run JavaScript, CSS or plugins from http URLs. This provides an override to get the old insecure behavior.|
 |--cipher-suite-blacklist|Comma-separated list of SSL cipher suites to disable.|
 |--debug-packed-apps|Adds debugging entries such as Inspect Element to context menus of packed apps.|
-|--disable-features|Lists separated by commas the name of features to disable. See Chromium's base::FeatureList::InitializeFromCommandLine for details|
+|--disable-features|Lists separated by commas the name of features to disable. See Chromium's base::FeatureList::InitializeFromCommandLine for details.|
 |--disable-kill-after-bad-ipc|Don't kill a child process when it sends a bad IPC message. Apart from testing, it is a bad idea from a security perspective to enable this switch.|
-|--disable-webrtc-encryption|Disables encryption of RTP Media for WebRTC. When Chrome embeds Content, it ignores this switch on its stable and beta channels|
+|--disable-webrtc-encryption|Disables encryption of RTP Media for WebRTC. When Chrome embeds Content, it ignores this switch on its stable and beta channels.|
 |--disable-xss-auditor|Disables Blink's XSSAuditor. The XSSAuditor mitigates reflective XSS.|
 |--enable-local-file-accesses|Enable file accesses.|
 |--enable-nacl-debug|Enables debugging via RSP over a socket.|
-|--remote-debugging-address|Use the given address instead of the default loopback for accepting remote debugging connections. Should be used together with --remote-debugging-port. Note that the remote debugging protocol does not perform any authentication, so exposing it too widely can be a security risk.|
-|--remote-debugging-port|Enables remote debug over HTTP on the specified port|
-|--inspect|Node's inspect flag|
-|--inspect-brk|Node's inspect and break flag|
+|--remote-debugging-address|Use the given address instead of the default loopback for accepting remote debugging connections. Should be used together with --remote-debugging-port. Note that the remote debugging protocol does not perform any authentication. Exposing it too widely can be a security risk.|
+|--remote-debugging-port|Enables remote debug over HTTP on the specified port.|
+|--inspect|Node's inspect flag.|
+|--inspect-brk|Node's inspect and break flag.|
 |--explicitly-allowed-ports|Explicitly allows additional ports using a comma-separated list of port numbers. |
 |--expose-internals-for-testing|Exposes the window.internals object to JavaScript for interactive development and debugging of layout tests that rely on it.|
 |--gpu-launcher|Extra command line options for launching the GPU process (normally used for debugging). Use like renderer-cmd-prefix.|
@@ -45,7 +45,7 @@ This check will compare the custom command line arguments set in the `package.js
 
 ### Risk
 The use of additional command line arguments can increase the application attack surface, disable security features or influence the overall security posture.
-For example, if Electron’s debugging is enabled, Electron will listen for V8 debugger protocol messages on the specified  port. An attacker could leverage the external debugger to subvert the application at runtime
+For example, if Electron’s debugging is enabled, Electron will listen for V8 debugger protocol messages on the specified  port. An attacker could leverage the external debugger to subvert the application at runtime.
 
 ### Auditing
 Review every `script` or `config` entry in the `package.json` of the target application:
