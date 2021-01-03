@@ -37,7 +37,7 @@ This setting can be used to limit the exploitability of certain issues. Not enfo
 origin. For instance, a Cross-Site Scripting vulnerability can be used to access the browser media system and silently record audio/video. While browsers have implemented notification to inform the user that a remote site is capturing the webcam stream, Electron does not display any notification.
 
 ### Auditing
-Review all occurrences of `setPermissionRequestHandler`. If used, manually evaluate the implementation and security of the custom callbacks. If not used, the application does not limit session permissions at all thus the configuration is open to abuses.
+Review all occurrences of `setPermissionRequestHandler`. If used, manually evaluate the implementation and security of the custom callbacks. If not used, the application does not limit session permissions at all, thus the configuration is open to abuses.
 
 ### References
 * https://electronjs.org/docs/all#sessetpermissionrequesthandlerhandler
