@@ -18,9 +18,9 @@ If `contextIsolation` is not used, malicious JS code can tamper JavaScript nativ
 
 Ensure that `contextIsolation` is always set with `contextIsolation: true`.
 
-Starting from Electron v5, it is expected to be enabled by default.
+Starting from Electron v12, the flag is enabled by default.
 
 ### References
 * https://electronjs.org/docs/all#3-enable-context-isolation-for-remote-content
 * https://speakerdeck.com/masatokinugawa/electron-abusing-the-lack-of-context-isolation-curecon-en
-* https://electronjs.org/docs/all#planned-breaking-api-changes-50
+* https://www.electronjs.org/docs/tutorial/context-isolation#how-do-i-enable-it
