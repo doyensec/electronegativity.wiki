@@ -13,7 +13,7 @@ win.webContents.on('will-navigate', (event, newURL) => {
 ***
 
 ### Risk
-This setting can be used to limit the exploitability of certain issues. Not enforcing navigation limits leaves the Electron application under full control to remote origins in case of accidental navigation.
+This setting can be used to limit the exploitability of certain issues. Not enforcing navigation limits can result in the Electron application being under the full control of remote origins in case of accidental navigation.
 
 ### Auditing
 Check every callback of the `will-navigate` and the `new-windows` events. These callbacks should be reviewed thoroughly to exclude potential flaws in the origin's validation mechanism.
