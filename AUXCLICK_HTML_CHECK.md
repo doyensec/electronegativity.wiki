@@ -1,4 +1,4 @@
-## AUXCLICK_HTML_CHECK - Limit navigation flows to untrusted origins 
+## AUXCLICK_HTML_CHECK - Limit navigation flows loading of untrusted origins 
 The creation of a new browser window or the navigation to untrusted origins may lead
 to severe vulnerabilities. Additionally, middle-click causes Electron to open a link within
 a new window. Under certain circumstances, this can be leveraged to execute arbitrary
@@ -8,7 +8,7 @@ JavaScript in the context of a new window.
 
 ### Risk
 Navigation to untrusted origins can facilitate attacks, thus it is recommend to
-limit the ability of a BrowserWindow and webview guest page to initiate new
+limit the ability of a `BrowserWindow` or webview guest page to initiate new
 navigation flows.
 Middle-click events can be leveraged to subvert the flow of the application. 
 
@@ -29,7 +29,7 @@ win.webContents.on('will-navigate', (event, newURL) => {
 
 However, libchromiumcontent will trigger middle-click events as `auxclick` instead of `click`.
 
-If you use `webview`, your application has to explicitly disable this insecure behaviour using something like:
+If you use `webview`, your application has to explicitly disable this insecure behavior using something like:
 ```xml
 <webview src="https://www.github.com/" disableblinkfeatures="Auxclick"></webview>
 ```
