@@ -8,7 +8,7 @@ The `insertCSS` and `executeJavaScript` functions allow injecting CSS and JavaSc
 In a vulnerable application, a remote page could leverage these functions to subvert the flow of the application by injecting malicious CSS or JavaScript.
 
 ### Auditing
-Search for occurrences of `insertCSS`, `executeJavaScript`, `eval`, `Function`, `setTimeout`, `setInterval` and `setImmediate` with user-supplied input in both `BrowserWindow`, webview tag and all other JavaScript resources.
+Search for occurrences of `insertCSS`, `executeJavaScript`, `eval`, `Function`, `setTimeout`, `setInterval` and `setImmediate` with user-supplied input in both `BrowserWindow` and webview tags and all other JavaScript resources.
 
 ### References
 * https://electronjs.org/docs/all#winevalcode
