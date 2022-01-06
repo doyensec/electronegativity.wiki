@@ -1,5 +1,5 @@
 ## SANDBOX_JS_CHECK - Use `sandbox` for untrusted origins
-While nodeIntegration tackles the problem of limiting access to Node.js primitives from a remote untrusted origin, it does neither mitigate security flaws introduced by Electron’s “glorified” APIs, nor does it solve prototype pollution. Electron extends the default JavaScript APIs (e.g. `window.open` returns an instance of `BrowserWindowProxy`) which leads to a larger attack surface.
+While nodeIntegration tackles the problem of limiting access to Node.js primitives from a remote untrusted origin, it neither mitigates security flaws introduced by Electron’s “glorified” APIs, nor solves prototype pollution. Electron extends the default JavaScript APIs (e.g., `window.open` returning an instance of `BrowserWindowProxy`) which leads to a larger attack surface.
 
 Instead, sandboxed renderers expose default JavaScript APIs. Additionally, a sandboxed renderer does not have a Node.js environment running (with the exception of preload scripts) and the renderers can only make changes to the system by delegating tasks to the main process via IPC.
 
@@ -8,7 +8,7 @@ This option should be enabled whenever there is a need to load untrusted content
 ***
 
 ### Risk
-Even with `nodeIntegration` disabled, the current implementation of Electron does not completely mitigate all risks introduced by loading untrusted resources. As such, it is recommended to enable `sandbox`.
+Even with `nodeIntegration` disabled, the current implementation of Electron does not completely mitigate all the risks introduced by loading untrusted resources. As such, it is recommended to enable `sandbox`.
 
 ### Auditing
 For `BrowserWindow`, sandboxing needs to be explicitly enabled:
@@ -20,7 +20,7 @@ mainWindow = new BrowserWindow({
 });
 ```
 
-To enable sandboxing for all BrowserWindow  instances, a command line argument is necessary:
+To enable sandboxing for all BrowserWindow instances, a command line argument is necessary:
 ```
 $ electron --enable-sandbox app.js
 ```
