@@ -1,8 +1,8 @@
 ## WEB_SECURITY_JS_CHECK - Do not use `disablewebsecurity`
 
-This flag gives access to the underline `disablewebsecurity` Chromium option. When
-this attribute is present, the guest page will have web security disabled. For instance,
-Same-Origin Policy (SOP) will not be enforced.
+This flag gives access to the underlying `disablewebsecurity` Chromium option. When
+this attribute is present, the guest page will have web security disabled. For instance, 
+the Same-Origin Policy (SOP) will not be enforced.
 
 > Please note that the Same-Origin Policy is not strictly enforced by the current
 > implementation of Electron, due to a design flaw. As a result, this option is practically
@@ -10,7 +10,7 @@ Same-Origin Policy (SOP) will not be enforced.
 ***
 
 ### Risk
-When enabled, SOP is not enforced and mixed content is allowed (e.g. https page using JavaScript, CSS from http origins).
+When enabled, SOP is not enforced and mixed content is allowed (e.g., HTTPS page using JavaScript, CSS from HTTP origins).
 
 ### Auditing
 
@@ -25,5 +25,5 @@ mainWindow = new BrowserWindow({
 
 Additionally, search for the runtime flag `—disable-web-security` in the `package.json`, and within the application codebase.
 
-### References 
+### References  
 * https://electronjs.org/docs/all#5-do-not-disable-websecurity
