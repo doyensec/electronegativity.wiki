@@ -7,12 +7,12 @@ It is possible to force-enable or force-disable these warnings by setting `ELECT
 * `win.webContents["ELECTRON_DISABLE_SECURITY_WARNINGS"] = true;`
 * `window.ELECTRON_DISABLE_SECURITY_WARNINGS = true;` as detailed in [electron/electron#11970](https://github.com/electron/electron/issues/11970) too.
 
-Note that if you decide to avoid these warnings because - for example - you run Electronegativity for each build, you may filter this tool's finding by setting the desired output severity (e.g. `--severity=Low`).
+Note that if you decide to avoid these warnings because, for example, you run Electronegativity for each build, you may filter this tool's findings by setting the desired output severity (e.g., `--severity=Low`).
 
 ***
 
 ### Risk
-Disabling this warning may hide the presence of misconfigurations or insecure patterns to the developers.
+Disabling this warning may hide the presence of misconfigurations or insecure patterns from the developers.
 
 ### Auditing
 Check if the flag is disabled in one of the aforementioned ways.
