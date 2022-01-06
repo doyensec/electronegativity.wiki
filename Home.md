@@ -150,7 +150,7 @@ Electronegativity currently implements the following checks:
 1. RemoteModuleJSCheck.js - [REMOTE_MODULE_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/REMOTE_MODULE_JS_CHECK)
 1. SandboxJSCheck.js - [SANDBOX_JS_CHECK]
 1. (https://github.com/doyensec/electronegativity/wiki/SANDBOX_JS_CHECK)
-1. SecurityWarningsDisabledJSCheck.js - [SECURITY_WARNINGS_DISABLED_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JS_CHECK)
+1. SecurityWarningsDisabledJSCheck.js - [SECURITY_WARNINGS_DISABLED_JS_CHECK (https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JS_CHECK)
 1. SecurityWarningsDisabledJSONCheck.js - [SECURITY_WARNINGS_DISABLED_JSON_CHECK](https://github.com/doyensec/electronegativity/wiki/SECURITY_WARNINGS_DISABLED_JSON_CHECK)
 1. WebSecurityHTMLCheck.js - [WEB_SECURITY_HTML_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_HTML_CHECK)
 1. WebSecurityJSCheck.js - [WEB_SECURITY_JS_CHECK](https://github.com/doyensec/electronegativity/wiki/WEB_SECURITY_JS_CHECK)
