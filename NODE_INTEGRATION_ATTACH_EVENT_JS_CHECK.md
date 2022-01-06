@@ -10,7 +10,7 @@ a website can lead to remote code execution. To display remote content,
 
 ### Risk
 If enabled, `nodeIntegration` allows JavaScript to leverage Node.js primitives
-and modules. This could lead to full remote system compromise if you are
+and modules. This could lead to full remote system compromise the application is
 rendering untrusted content.
 
 ### Auditing
