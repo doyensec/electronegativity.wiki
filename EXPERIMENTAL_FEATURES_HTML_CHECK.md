@@ -6,7 +6,7 @@ The `experimentalFeatures` and `experimentalCanvasFeatures` flags can be used to
 Experimental features may introduce bugs and increase the application attack surface.
 
 ### Auditing
-Search for `experimentalFeatures`, `experimentalCanvasFeatures` flags set to true within the webPreferences of webview tags:
+Search for `experimentalFeatures` and `experimentalCanvasFeatures` flags set to true within the webPreferences of webview tags:
 
 ```xml
 <webview src="https://doyensec.com" webpreferences="experimentalCanvasFeatures=true"></webview>
