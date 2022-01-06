@@ -8,7 +8,7 @@ Electronegativity has a mechanism to automatically fetch the latest Electron rel
 
 The resulting `releases.<etag>.json` file is parsed by the `AVAILABLE_SECURITY_FIXES_GLOBAL_CHECK`, which determines whether the Electron version of the targeted application is missing the latest available security patches or if it can be regarded as safe.
 
-In order to make this decision Electronegativity parses the changelog body of the interested versions, looking for the presence of `[security]` tags or **Security** sections.
+In order to make this decision Electronegativity parses the changelog body of the newer versions, looking for the presence of `[security]` tags or **Security** sections.
 
 Right now Electronegativity is using `ELECTRON_VERSION_JSON_CHECK` to infer the target's Electron version by parsing its `package.json` file. As suggested in [#30](https://github.com/doyensec/electronegativity/issues/30#issue-399845975), there may be other ways to detect it for already packed applications.
 
