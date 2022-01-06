@@ -7,7 +7,7 @@ Mixed content occurs when the initial HTML page is loaded over a secure HTTPS co
 ***
 
 ### Risk
-HTTP, Mixed Content and TLS validation opt-out should not be used, as it makes possible to sniff and tamper the user’s traffic.
+HTTP, Mixed Content and opting out of TLS validation should not be used, as it makes possible to eavesdrop on and tamper with the traffic between the user and the application.
 If `nodeIntegration` is also enabled, an attacker can inject malicious JavaScript and compromise the user’s host.
 
 ### Auditing
