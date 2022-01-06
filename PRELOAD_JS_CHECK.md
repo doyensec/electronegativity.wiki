@@ -1,6 +1,6 @@
 ## PRELOAD_JS_CHECK - Review the use of preload scripts 
 
-Despite disabling `nodeIntegration` or enabling `sandbox`, _preload scripts_ have access to Node.js APIs. When node integration is turned off, the preload script can reintroduce Node global symbols back to the global scope. Also, the current implementation of the Chromium sandbox still allows access to all underlying Electron/Node.js primitives using either the remote module or internal IPC:
+Despite disabling `nodeIntegration` or enabling `sandbox`, _preload scripts_ have access to Node.js APIs. When Node integration is turned off, the preload script can reintroduce Node global symbols back to the global scope. The current implementation of the Chromium sandbox also still allows access to all underlying Electron/Node.js primitives using either the remote module or internal IPC:
 
 #1 - Sandbox bypass in preload scripts using remote
 ```js
@@ -27,7 +27,7 @@ internal channels.
 ### Risk
 Improper use of preload scripts can introduce nodeIntegration or sandbox
 bypasses, in addition to other vulnerabilities.
-If `contextIsolation` is not used, there is also the risk that malicious code may be able to tamper sensitive operations with prototype pollution attacks.
+If `contextIsolation` is not used, there is also the risk that malicious code may be able to tamper with sensitive operations with prototype pollution attacks.
 
 ### Auditing
 Search for the `preload` directive within the `webPreferences` of `BrowserWindow`. Manually
