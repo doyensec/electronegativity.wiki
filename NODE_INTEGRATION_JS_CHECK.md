@@ -10,7 +10,7 @@ If enabled, `nodeIntegration` allows JavaScript to leverage Node.js primitives a
 ### Auditing
 `nodeIntegration` and `nodeIntegrationInWorker` are boolean options that can be used to determine whether Node integration is enabled.
 
-For `BrowserWindow`, default is true. If the option is not present, or is set to true/1, `nodeIntegration` is enabled as in the following examples:
+For `BrowserWindow`, the option defaults to true before v5.0.0. If the option is not present, or is set to true/1, `nodeIntegration` is enabled as in the following examples:
 
 ```js
 mainWindow = new BrowserWindow({
